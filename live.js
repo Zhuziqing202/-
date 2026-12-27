@@ -30,11 +30,11 @@
  return
  }
  if(!$('.intro'))return;
- document.title=p.name+' · zhuu';
+ document.title=p.name+'的个人主页 · zhuu';
  $('.intro span').textContent=p.name;
  $('.intro p').textContent=p.status.replace(/。$/,'')+'。\n'+p.interests;
  $('#about p').textContent=p.bio;
- if(image(p.portrait)){$('.portrait img').src=image(p.portrait);$('.portrait img').alt=p.name;$('.portrait a').href=image(p.portrait)}
+
  for(const id of ['digitals','travel','architecture']){
  const a=$('.cards .'+id);a.querySelector('h3').firstChild.textContent=data[id].title;a.querySelector('p').textContent=data[id].summary
  }
